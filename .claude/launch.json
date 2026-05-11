@@ -1,0 +1,14 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "assetyzer",
+      "runtimeExecutable": "/bin/bash",
+      "runtimeArgs": [
+        "-c",
+        "export PATH=/Users/faheemuddin.naseem/.nvm/versions/node/v20.19.6/bin:$PATH && cd /Users/faheemuddin.naseem/Desktop/temp/assetyzer && exec node ./node_modules/next/dist/bin/next start"
+      ],
+      "port": 3000
+    }
+  ]
+}
